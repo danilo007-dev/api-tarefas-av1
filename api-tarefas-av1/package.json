@@ -1,0 +1,15 @@
+{
+  "name": "api-tarefas-av1",
+  "version": "1.0.0",
+  "description": "API simples de tarefas - AV1",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
